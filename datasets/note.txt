@@ -1,1 +1,1 @@
-Your dataset will be stored here
+The BraTS data is downloaded and preprocessed into this folder by prepare_data.py (not needed on MAIA, where the preprocessed data is in ~/shared/datasets/brats2d).
